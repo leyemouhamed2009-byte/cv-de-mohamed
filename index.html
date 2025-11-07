@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV</title>
+    <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+    <div class="cv-container">
+        <header class="cv-header">
+            <div class="contact-info">
+                <h1>MOUHAMED LEYE</h1>
+                <p>Etudiant en informatique</p>
+                <div class="address">
+                    <p>Email: leyemouhamed2009@gmail.com</p>
+                    <p>Adresse: Hersent, Thies</p>
+                    <p>Tél: +221 70 510 38 79</p>
+                </div>
+            </div>
+            <div class="photo">
+                <img src="photo.png" alt="Photo">
+            </div>
+        </header>
+
+        <section class="cv-section">
+            <h2>Expérience Professionnelle</h2>
+            <div class="experience">
+                <h3>Encadreur-Mathematique </h3>
+                <p class="date">2025 - Présent</p>
+                <p>Encadreur-mathematique dans tous les niveaux</p>
+                
+                <h3>Encadreur-Physique</h3>
+                <p class="date">2023 - 2024</p>
+                <p>Encadreur-Physique dans tous les niveaux</p>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Formation</h2>
+            <div class="education">
+                <h3>BFEM</h3>
+                <p class="date">2019 - 2020</p>
+                <p>Lycée Mbacké 2</p>
+                
+                <h3>Baccarauriat en Serie S1</h3>
+                <p class="date">2022 - 2023</p>
+                <p>Lycée Mbacké 2</p>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Compétences</h2>
+            <ul class="skills">
+                <li>HTML5, CSS3, JavaScript</li>
+                <li>Base en sybersecurité</li>
+                <li>Intelligence artificielle</li>
+                <li>Reseau</li>
+            </ul>
+        </section>
+
+        <section class="cv-section">
+            <h2>Contact</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="prenom">Prenom:</label>
+                    <input type="text" id="name" name="name" placeholder="Saisir votre prenom" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Nom:</label>
+                    <input type="text" id="name" name="name" placeholder="Saisir votre nom" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Saisir votre mail" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Saisir votre message" required></textarea>
+                </div>
+                
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="../MON CV/cv.js"></script>
+</body>
+</html>
